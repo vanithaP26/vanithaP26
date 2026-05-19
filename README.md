@@ -4,8 +4,6 @@
 
 ### 🎓 MCA Student | 📊 Aspiring Data Analyst | 💻 Software & Data Analytics Learner
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=24&duration=3000&color=36BCF7&center=true&vCenter=true&width=700&lines=Aspiring+Data+Analyst;MCA+Student;Python+%7C+SQL+%7C+Power+BI;AI+%26+Big+Data+Learner;Turning+Data+Into+Insights" />
-
 </div>
 
 ---
@@ -137,20 +135,13 @@ Python • Flask • MySQL • JavaScript • HTML • CSS
 # 📊 GitHub Stats
 
 <p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=vanithaP26&show_icons=true&theme=tokyonight" height="180em" />
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=vanithaP26&layout=compact&theme=tokyonight" height="180em" />
+<img src="https://github-readme-stats.vercel.app/api?username=vanithaP26&show_icons=true&theme=radical" />
 </p>
-
----
-
-# 🔥 GitHub Streak
 
 <p align="center">
-<img src="https://streak-stats.demolab.com?user=vanithaP26&theme=tokyonight" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=vanithaP26&layout=compact&theme=radical" />
 </p>
 
----
 
 # 🏆 Certifications
 
