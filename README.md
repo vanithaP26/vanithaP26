@@ -144,8 +144,6 @@ Python • Flask • MySQL • JavaScript • HTML • CSS
 
 🎖️ AI Python Programming – ID Tech Solutions Pvt Ltd
 
-🎖️ Data Analytics Internship – ApexPlanet (AICTE)
-
 🎖️ Internship – Global Logica Software Technologies
 
 ---
