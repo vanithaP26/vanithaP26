@@ -138,6 +138,7 @@ Python • Flask • MySQL • JavaScript • HTML • CSS
 
 <p align="center">
 <img src="https://github-readme-stats.vercel.app/api?username=vanithaP26&show_icons=true&theme=tokyonight" height="180em" />
+
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=vanithaP26&layout=compact&theme=tokyonight" height="180em" />
 </p>
 
@@ -146,7 +147,7 @@ Python • Flask • MySQL • JavaScript • HTML • CSS
 # 🔥 GitHub Streak
 
 <p align="center">
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=vanithaP26&theme=tokyonight" />
+<img src="https://streak-stats.demolab.com?user=vanithaP26&theme=tokyonight" />
 </p>
 
 ---
